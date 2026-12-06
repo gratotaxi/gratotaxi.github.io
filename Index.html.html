@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grato Taxi – შემოგვიერთდი Yandex Go-ზე</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800&display=swap">
+<style>
+:root{
+  --bg:#0c0a06; --surface:#17130a; --line:#3a3015; --text:#f6f0df; --muted:#b8ad8c;
+  --gold:#ffc61a; --gold-ink:#1a1400; --wa:#25d366;
+  color-scheme:dark; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Georgian","Segoe UI",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;align-items:center;gap:12px}
+.mark{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--gold-ink);display:grid;place-items:center;font-weight:800;font-size:22px}
+.brand{font-weight:800;letter-spacing:.04em;font-size:18px}
+.brand span{color:var(--gold)}
+.hero{display:grid;gap:32px;padding:24px 0 56px;align-items:center}
+@media(min-width:800px){.hero{grid-template-columns:1.2fr 1fr;padding-top:56px}}
+h1{font-size:clamp(28px,5.5vw,46px);line-height:1.2;margin:0 0 16px;font-weight:800}
+.lead{color:var(--muted);font-size:18px;max-width:34em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:10px;font-weight:600;font-size:17px;text-decoration:none;min-height:48px}
+.btn.wa{background:var(--wa);color:#04210f}
+.btn.call{background:var(--gold);color:var(--gold-ink)}
+.btn:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.offer{background:var(--gold);color:var(--gold-ink);border-radius:20px;padding:28px 24px;position:relative;overflow:hidden}
+.offer::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;background:repeating-linear-gradient(45deg,var(--gold-ink) 0 10px,transparent 10px 20px);opacity:.14}
+.offer small{display:block;font-size:16px;font-weight:600}
+.offer .big{font-size:clamp(72px,16vw,112px);font-weight:800;line-height:1;margin:6px 0}
+.offer p{margin:0;font-size:18px;font-weight:600}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,4vw,32px);margin:0 0 24px}
+.terms{list-style:none;margin:0;padding:0}
+.terms li{display:grid;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.terms li:last-child{border-bottom:0}
+@media(min-width:700px){.terms li{grid-template-columns:260px 1fr;align-items:baseline}}
+.terms b{color:var(--gold);font-size:20px}
+.terms span{color:var(--muted);font-size:17px}
+.cta{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px 24px}
+.cta h2{margin-bottom:8px}
+.cta p{color:var(--muted);margin:0 0 24px}
+.phone{display:block;font-size:clamp(28px,6vw,40px);font-weight:800;color:var(--gold);margin-bottom:20px;text-decoration:none}
+.apply{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+.apply h2{margin-bottom:8px}
+.apply .hint{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:16px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+.field{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.field input{font:inherit;font-size:17px;font-weight:400;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);width:100%}
+.field input:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.field small{font-weight:400;color:var(--muted)}
+.apply button.btn{border:0;cursor:pointer;font-family:inherit;margin-top:20px;width:100%}
+.note{color:var(--muted);font-size:15px;margin:16px 0 0}
+footer{padding:32px 0 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true">G</div>
+    <div class="brand">GRATO <span>TAXI</span></div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>გყავს საკუთარი ავტომობილი და მუშაობ Yandex Go-ზე?</h1>
+        <p class="lead">შემოგვიერთდი Grato Taxi-ში და გააგრძელე მუშაობა შეყოვნების გარეშე.</p>
+        <div class="btns">
+          <a class="btn wa" href="https://wa.me/995598713122">მოგვწერე WhatsApp-ზე</a>
+          <a class="btn call" href="tel:+995598713122">დაგვირეკე</a>
+        </div>
+      </div>
+      <div class="offer">
+        <small>პარკის საკომისიო პირველ 14 დღეს</small>
+        <div class="big">0%</div>
+        <p>შემდეგ მხოლოდ 2.5%</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>პირობები მძღოლებისთვის</h2>
+      <ul class="terms">
+        <li><b>თანხის განაღდება 24/7</b><span>გამომუშავებული თანხის განაღდება შეგიძლია დღე-ღამის ნებისმიერ დროს.</span></li>
+        <li><b>14 დღე უფასოდ</b><span>პარკის საკომისიო პირველი 14 დღე არ გერიცხება. შემდეგ საკომისიო მხოლოდ 2.5%-ია.</span></li>
+        <li><b>ყოველკვირეული გათამაშებები</b><span>პარკის მძღოლებისთვის ყოველკვირეულად ვატარებთ გათამაშებებს.</span></li>
+      </ul>
+    </section>
+
+    <section id="apply">
+      <form class="apply" id="applyForm">
+        <h2>შეავსე განაცხადი</h2>
+        <p class="hint">შეავსე ველები და განაცხადი WhatsApp-ით გამოგვიგზავნე.</p>
+        <div class="grid">
+          <label class="field">სახელი<input name="fname" type="text" autocomplete="given-name" required></label>
+          <label class="field">გვარი<input name="lname" type="text" autocomplete="family-name" required></label>
+          <label class="field">ტელეფონის ნომერი<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label class="field">მანქანის მარკა და მოდელი <small>არასავალდებულო</small><input name="car" type="text"></label>
+        </div>
+        <button class="btn wa" type="submit">გაგზავნა WhatsApp-ზე</button>
+        <p class="note">მართვის მოწმობის და ტექ-პასპორტის ფოტოები და ანგარიშის ნომერი, სადაც თანხა ჩაგერიცხება, გამოგვიგზავნე WhatsApp-ის ჩატში.</p>
+      </form>
+    </section>
+
+    <section>
+      <div class="cta">
+        <h2>დაიწყე დღესვე</h2>
+        <p>მოგვწერე ან დაგვირეკე და გეტყვით, როგორ შემოგვიერთდე.</p>
+        <a class="phone" href="tel:+995598713122">598 713 122</a>
+        <div class="btns">
+          <a class="btn wa" href="https://wa.me/995598713122">WhatsApp</a>
+          <a class="btn call" href="tel:+995598713122">დარეკვა</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Grato Taxi · Yandex Go პარტნიორი პარკი</footer>
+</div>
+<script>
+document.getElementById('applyForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(e.target);
+  var lines=['გამარჯობა! მინდა შემოგიერთდეთ Grato Taxi-ში.','სახელი: '+d.get('fname').trim(),'გვარი: '+d.get('lname').trim(),'ტელეფონი: '+d.get('phone').trim()];
+  var car=(d.get('car')||'').trim();
+  if(car){lines.push('მანქანა: '+car);}
+  var a=document.createElement('a');
+  a.href='https://wa.me/995598713122?text='+encodeURIComponent(lines.join('\n'));
+  a.target='_blank';a.rel='noopener';
+  document.body.appendChild(a);a.click();a.remove();
+});
+</script>
+</body>
+</html>
